@@ -1,24 +1,26 @@
-# ==================================
-# Ant Bank Hong Kong
-# ===================================
 
-DOMAIN-SUFFIX,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com
-DOMAIN-SUFFIX,antbank-cdn.marmot-cloud.com
-DOMAIN-SUFFIX,msync.mpaas.cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX,gw.alipayobjects.com
-DOMAIN-SUFFIX,cdn.marmot-cloud.com
-DOMAIN-SUFFIX,collect.alipay.com
-DOMAIN-SUFFIX,raccoon.antbank.hk
-DOMAIN-SUFFIX,app-analytics-services.com
-DOMAIN-SUFFIX,mdap.mpaas.cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX,mgw.mpaas.cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX,render.alipay.com
-DOMAIN-SUFFIX,sdk.marmot-cloud.com
-DOMAIN-SUFFIX,cloudauth-device.ap-southeast-1.aliyuncs.com
-DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+# Ant Bank Hong Kong - 香港蚂蚁银行
+
+# 银行自身域名
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,antbankhk.com.cn
 DOMAIN-SUFFIX,hk-production-zmgs.zoloz.net
-DOMAIN-SUFFIX,assets.hk.antbankhk.com.cn
-DOMAIN-SUFFIX,bailingual.marmot-cloud.com
-DOMAIN-SUFFIX,cloudauth-device.aliyuncs.com
+
+# Marmot Cloud 服务
+DOMAIN-SUFFIX,marmot-cloud.com
+
+# 阿里云及 MPAAS 服务
+DOMAIN-SUFFIX,cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,ap-southeast-1.aliyuncs.com
+DOMAIN-SUFFIX,aliyuncs.com
+
+# 支付宝相关服务
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+
+# 应用分析及统计
+DOMAIN-SUFFIX,app-analytics-services.com
+
+
 DOMAIN-SUFFIX,firebase-settings.crashlytics.com
 DOMAIN-SUFFIX,firebaseinstallations.googleapis.com
