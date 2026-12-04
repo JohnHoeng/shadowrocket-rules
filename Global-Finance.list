@@ -5,36 +5,7 @@
 # ==========================================
 
 # Bank official domain
-DOMAIN-SUFFIX,antbank.hk,DIRECT
-DOMAIN-SUFFIX,raccoon.antbank.hk,DIRECT
-DOMAIN-SUFFIX,assets.hk.antbankhk.com.cn,DIRECT
-
-# Marmot Cloud
-DOMAIN-SUFFIX,antbank-cdn.marmot-cloud.com,DIRECT
-DOMAIN-SUFFIX,cdn.marmot-cloud.com,DIRECT
-DOMAIN-SUFFIX,sdk.marmot-cloud.com,DIRECT
-DOMAIN-SUFFIX,bailingual.marmot-cloud.com,DIRECT
-
-# Alibaba Cloud MPaaS
-DOMAIN-SUFFIX,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com,DIRECT
-DOMAIN-SUFFIX,msync.mpaas.cn-hongkong.aliyuncs.com,DIRECT
-DOMAIN-SUFFIX,mdap.mpaas.cn-hongkong.aliyuncs.com,DIRECT
-DOMAIN-SUFFIX,mgw.mpaas.cn-hongkong.aliyuncs.com,DIRECT
-DOMAIN-SUFFIX,cloudauth-device.ap-southeast-1.aliyuncs.com,DIRECT
-DOMAIN-SUFFIX,cloudauth-device.aliyuncs.com,DIRECT
-
-# Alipay services
-DOMAIN-SUFFIX,gw.alipayobjects.com,DIRECT
-DOMAIN-SUFFIX,collect.alipay.com,DIRECT
-DOMAIN-SUFFIX,render.alipay.com,DIRECT
-
-# ZOLOZ identity verification
-DOMAIN-SUFFIX,hk-production-zmgs.zoloz.net,DIRECT
-
-# Analytics
-DOMAIN-SUFFIX,app-analytics-services.com,DIRECT
-
-# Google Firebase - exact observed hosts
-DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com,DIRECT
-DOMAIN-SUFFIX,firebaseinstallations.googleapis.com,DIRECT
-DOMAIN-SUFFIX,firebase-settings.crashlytics.com,DIRECT
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,antbank.com
+DOMAIN-SUFFIX,raccoon.antbank.hk
+DOMAIN-SUFFIX,assets.hk.antbankhk.com.cn
